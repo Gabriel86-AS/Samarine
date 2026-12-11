@@ -1,5 +1,5 @@
 # Samarine
-<img width="1920" height="632" alt="chassis v16" src="https://github.com/user-attachments/assets/e3fc9cd8-694c-4530-a8b0-acddf55f3e6a" /> 
+<img alt="Samarine chassis" src="images/chassis-hero.png" /> 
 Samarine is a remotely operated underwater vehicle (ROV), meant to make underwater robotics more accessible to students and researchers who want to leverage its advantages to increase our understanding of marine environments.
  
 It is made with a 3D printed chassis and 2 custom PCB boards (files on this repo), and an IP camera plus 2 LEDs. It features an ESP32 as the main "brain" of the robot. The ESP32 will receive control signals from a laptop and the camera will stream video to the laptop directly in H.264 video. 
@@ -15,11 +15,11 @@ It has 3 motors: one to go up and down, and two for going forward and turning le
  
 ## 3D assembly 
 Well, I think it's pretty intuitive. There are 6 parts made to be printed in a 3D printer with an area of at least 32×33 cm. First you permanently glue with superglue the parts that make the top and bottom part.
-<img width="857" height="508" alt="image" src="https://github.com/user-attachments/assets/7d75ab7d-f524-45fa-baf2-2c3b33719ae6" />
-<img width="565" height="295" alt="image" src="https://github.com/user-attachments/assets/22462e6f-66fc-44bf-90e5-b13bd5a2d257" />
-<img width="880" height="721" alt="image" src="https://github.com/user-attachments/assets/ec89767f-89fa-405f-b72e-6b40c420c45b" />
+<img alt="Top half: Top_upper + TopBack_Piece glued" src="images/assembly-1-top-half.png" width="600" />
+<img alt="Bottom half: Top_Bottom + bottomBack_piece glued" src="images/assembly-2-bottom-half.png" width="600" />
+<img alt="Top and bottom halves together" src="images/assembly-3-halves-together.png" width="600" />
 Finally, we just screw the top and bottom parts together with M3 screws, attach the motors to the motor pieces and screw everything together.
-<img width="746" height="551" alt="image" src="https://github.com/user-attachments/assets/324fce4d-ef8e-4c88-81bf-17999ab5969e" />
+<img alt="Complete chassis with thruster holders" src="images/assembly-4-complete.png" width="600" />
  
 ## PCBs
 Samarine uses 2 custom PCBs designed in KiCad (source files in `Samarine Motherboard/` and `Batterypcb/`).
