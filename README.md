@@ -21,6 +21,17 @@ Well, I think it's pretty intuitive. There are 6 parts made to be printed in a 3
 Finally, we just screw the top and bottom parts together with M3 screws, attach the motors to the motor pieces and screw everything together.
 <img width="746" height="551" alt="image" src="https://github.com/user-attachments/assets/324fce4d-ef8e-4c88-81bf-17999ab5969e" />
  
+## PCBs
+Samarine uses 2 custom PCBs designed in KiCad (source files in `Samarine Motherboard/` and `Batterypcb/`).
+
+**Motherboard:** the main board inside the hull. It holds the ESP32, the RS-485 module for the tether, the boost and buck converters, the main power switch, and the pads for the 3 ESCs, camera, lights, sensors and modules.
+
+<img alt="Samarine motherboard PCB (KiCad 3D view)" src="images/samarine-motherboard-pcb.png" width="800" />
+
+**Battery PCB:** holds the battery cells in series (2S) with a fuse, and gives the BAT−, 1S and 2S pads that connect to the motherboard's J7.
+
+<img alt="Samarine battery PCB (KiCad 3D view)" src="images/samarine-battery-pcb.png" width="800" />
+
 ## Quick guide on its electronics
  
  
